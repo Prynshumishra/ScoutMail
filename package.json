@@ -1,0 +1,33 @@
+{
+  "name": "proofr",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "predev": "node -e \"const fs=require('fs'),cp=require('child_process'),p='.next/dev/node_modules';try{fs.lstatSync(p);try{fs.unlinkSync(p)}catch{try{fs.rmdirSync(p)}catch{cp.execSync('cmd /c rmdir .next\\\\dev\\\\node_modules',{stdio:'ignore'})}}}catch{}\"",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "db:seed": "node scripts/seed-mongodb.mjs"
+  },
+  "dependencies": {
+    "@types/nodemailer": "^8.0.2",
+    "lucide-react": "^1.88.0",
+    "mongodb": "^7.10.0",
+    "next": "16.5.0",
+    "nodemailer": "^10.6.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "unpdf": "^2.2.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}
