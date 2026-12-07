@@ -66,4 +66,4 @@ node scripts/source_and_verify.mjs
 
 ## Methodology Doc
 
-See [METHODOLOGY_DOC.md](./METHODOLOGY_DOC.md) for the complete 9-section writeup covering approach, data sourcing, email-finding methodology & cost per 1,000 founders, matching/personalisation, tools, architecture, costs, trade-offs, and product roadmap.
+See [METHODOLOGY_DOC.md](https://docs.google.com/document/d/1wQ5_CI4i_OLqSDGzsMy6D_KJuhua57_jjyak1CuyO0A/edit?usp=sharing) for the complete 9-section writeup covering approach, data sourcing, email-finding methodology & cost per 1,000 founders, matching/personalisation, tools, architecture, costs, trade-offs, and product roadmap.
